@@ -8,4 +8,4 @@ npm install
 npm start
 ```
 
-navigate to [localhost:3000](http://localhost:3000/table)
+navigate to [localhost:3000](http://localhost:3000/todo)
